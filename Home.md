@@ -6,7 +6,8 @@ Pars Ofis Araçları, Microsoft Office dağıtımını, ofis yazılımlarını i
 
 - [Kurulum](Kurulum): Setup ve Portable paketlerinin farkı, kurulum adımları.
 - [Office dağıtımı](Office-Dagitimi): Dağıtım oluşturma, XML, ODT ve ISO.
-- [Lisans ve bakım](Lisans-ve-Bakim): Lisans okuma, KMS testi, SaRA, belge dönüştürme.
+- [Lisans ve bakım](Lisans-ve-Bakim): Lisans okuma, KMS testi, Office onarımı, belge dönüştürme.
+- [Otomasyon](Otomasyon): RMM araçları için `--install-profile` ile sessiz kurulum.
 - [Derleme](Derleme): Kaynak koddan derleme ve paketleme.
 - [Sorun giderme](Sorun-Giderme): Sık karşılaşılan sorunlar ve çözümleri.
 
