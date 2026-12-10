@@ -24,6 +24,14 @@ Kaldırmak için Windows Ayarlar > Uygulamalar listesini kullanın.
 
 Ayarlar Windows kullanıcı profilinde (kayıt defteri) saklanır. Portable klasörünü başka bir bilgisayara taşıdığınızda ayarlar ve indirme geçmişi taşınmaz.
 
+## Sessiz kurulum
+
+Program ayrıntı panelinde **İndir** düğmesinin yanındaki **Sessiz kur** kutusunu işaretlerseniz, indirme tamamlandığında kurulum dosyası penceresiz çalıştırılır. Seçim uygulamada saklanır.
+
+- Kurulum türü dosyadan tanınır: MSI, Inno Setup, NSIS, InstallShield, WiX Burn, Squirrel.
+- Tür tanınamazsa ve programın winget kimliği varsa `winget install --silent` kullanılır.
+- Yönetici izni gereken kurulumlarda Windows UAC onayı isteyebilir.
+
 ## Dil
 
 Arayüz dili **Ayarlar > Dil** bölümünden değiştirilir. Dil değişince pencere uygulama kapanmadan yeniden kurulur.
