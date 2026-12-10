@@ -31,6 +31,7 @@ Program ayrıntı panelinde **İndir** düğmesinin yanındaki **Sessiz kur** ku
 - Kurulum türü dosyadan tanınır: MSI, Inno Setup, NSIS, InstallShield, WiX Burn, Squirrel.
 - Tür tanınamazsa ve programın winget kimliği varsa `winget install --silent` kullanılır.
 - Yönetici izni gereken kurulumlarda Windows UAC onayı isteyebilir.
+- Kurulum bitince "Kuruldu · Yüklü" bilgisi, tepsi bildirimi ve katalogda **Yüklü** rozeti gösterilir. Kurulum başarısızsa çıkış kodu bildirilir.
 
 ## Dil
 
