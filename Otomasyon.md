@@ -14,7 +14,7 @@ JSON veya INI (`anahtar = değer`) kullanılabilir.
 
 ```json
 {
-  "download": ["Notepad++", "break"],
+  "download": ["Notepad++"],
   "winget": ["Microsoft.PowerToys", "7zip.7zip"],
   "office_xml": "C:\\config\\configuration.xml",
   "dry_run": false,
@@ -24,7 +24,7 @@ JSON veya INI (`anahtar = değer`) kullanılabilir.
 ```
 
 ```ini
-download = Notepad++, break
+download = Notepad++
 winget = Microsoft.PowerToys, 7zip.7zip
 office_xml = configuration.xml
 dry_run = false
