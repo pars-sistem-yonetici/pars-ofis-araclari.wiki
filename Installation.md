@@ -4,8 +4,8 @@ Pars Ofis Araçları ships in two forms. Both are on the [latest release](https:
 
 | Package | File | When to use |
 |---|---|---|
-| Setup | `Pars-Ofis-Araclari-Setup-1.2.0.exe` | If you want a Start menu shortcut and an uninstall entry |
-| Portable | `Pars-Ofis-Araclari-Portable-1.2.0.zip` | If you want to run it without installing or carry it on a USB drive |
+| Setup | `Pars-Ofis-Araclari-Setup-1.3.0.exe` | If you want a Start menu shortcut and an uninstall entry |
+| Portable | `Pars-Ofis-Araclari-Portable-1.3.0.zip` | If you want to run it without installing or carry it on a USB drive |
 
 ## Installing with Setup
 
