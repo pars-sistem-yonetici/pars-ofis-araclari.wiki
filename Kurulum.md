@@ -4,8 +4,8 @@ Pars Ofis Araçları iki biçimde dağıtılır. Her ikisi de [son sürüm](http
 
 | Paket | Dosya | Ne zaman |
 |---|---|---|
-| Setup | `Pars-Ofis-Araclari-Setup-1.3.1.exe` | Başlat menüsü kısayolu ve kaldırma kaydı istiyorsanız |
-| Portable | `Pars-Ofis-Araclari-Portable-1.3.1.zip` | Kurulum yapmadan çalıştırmak veya bir bellekte taşımak istiyorsanız |
+| Setup | `Pars-Ofis-Araclari-Setup-1.5.0.exe` | Başlat menüsü kısayolu ve kaldırma kaydı istiyorsanız |
+| Portable | `Pars-Ofis-Araclari-Portable-1.5.0.zip` | Kurulum yapmadan çalıştırmak veya bir bellekte taşımak istiyorsanız |
 
 ## Setup ile kurulum
 
@@ -40,3 +40,24 @@ Arayüz dili **Ayarlar > Dil** bölümünden değiştirilir. Dil değişince pen
 ## İndirme klasörü
 
 Varsayılan indirme klasörü Windows'un `Downloads` klasörüdür. **Ayarlar > İndirme klasörü** bölümünden değiştirilebilir.
+
+## Güncelleme
+
+Uygulama yeni sürümleri kendisi denetler: açılışta ve **Ayarlar > Güncellemeler** bölümünde seçilen aralıkta (her 6, 12 veya 24 saatte bir; istenirse kapatılabilir). Hemen denetlemek için aynı bölümdeki **Güncellemeleri kontrol et** düğmesini kullanın.
+
+- **Setup ile kurulu kopya:** Onay verdiğinizde yeni Setup paketi indirilir ve SHA-256 özeti doğrulanır; uygulama kapanır, kurulum sessizce çalışır ve uygulama yeniden açılır.
+- **Portable kopya:** Taşınabilir paket program içinden indirilir (ilerleme, duraklat/sürdür). İndirme bitince zip'i açıp mevcut klasörün üzerine kopyalayın.
+
+## İndirme ayarları
+
+**Ayarlar > İndirme ayarları** bölümünden:
+
+- **Eşzamanlı indirme:** Aynı anda kaç indirmenin çalışacağı (1-6). Fazlası sıraya alınır.
+- **Hız sınırı:** Tüm indirmeler için ortak üst sınır (sınırsız veya 512 KB/s - 10 MB/s).
+- **Proxy:** `http://host:port`, `socks5://host:port` veya `kullanici:sifre@host:port`. Boş bırakılırsa sistem proxy'si kullanılır.
+
+İndirilen dosyaların listesi **İndirilenler > İndirme geçmişi** sayfasında durur: kayıtları tekrar indirebilir veya klasörlerini açabilirsiniz.
+
+## Görünüm
+
+**Ayarlar > Görünüm** bölümünde açık/koyu tema ve renk paleti (Sıcak kâğıt, Gece mavisi, Adaçayı) seçilir.

@@ -40,4 +40,10 @@ Zip the whole deployment folder. Name it `Pars-Ofis-Araclari-Portable-<version>.
 
 ## Version number
 
-The version is read from `CMakeLists.txt` and from `AppVersion` in `packaging/installer.iss`. Update both together.
+The version lives in three places that must be updated together:
+
+- `project(... VERSION ...)` in `CMakeLists.txt`
+- `setApplicationVersion(...)` in `src/main.cpp`
+- `AppVersion` in `packaging/installer.iss`
+
+The exe's Windows version metadata (through `resources/app.rc.in`) comes from the CMake project version automatically; it needs no separate update. The package names in the README (`...-<version>.exe`) are updated by hand.

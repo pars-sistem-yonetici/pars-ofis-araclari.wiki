@@ -40,4 +40,10 @@ Dağıtım klasörünün tamamını bir zip dosyasına koyun. Dosya adı `Pars-O
 
 ## Sürüm numarası
 
-Sürüm, `CMakeLists.txt` ve `packaging/installer.iss` içindeki `AppVersion` değerinden okunur. İkisini birlikte güncelleyin.
+Sürüm üç yerde tutulur ve birlikte güncellenmelidir:
+
+- `CMakeLists.txt` içindeki `project(... VERSION ...)`
+- `src/main.cpp` içindeki `setApplicationVersion(...)`
+- `packaging/installer.iss` içindeki `AppVersion`
+
+Exe'nin Windows sürüm bilgisi (`resources/app.rc.in` üzerinden) CMake proje sürümünden otomatik gelir; ayrıca güncellenmesi gerekmez. README'deki paket adları da (`...-<sürüm>.exe`) elle güncellenir.

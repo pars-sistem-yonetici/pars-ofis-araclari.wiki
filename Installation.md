@@ -4,8 +4,8 @@ Pars Ofis Araçları ships in two forms. Both are on the [latest release](https:
 
 | Package | File | When to use |
 |---|---|---|
-| Setup | `Pars-Ofis-Araclari-Setup-1.3.1.exe` | If you want a Start menu shortcut and an uninstall entry |
-| Portable | `Pars-Ofis-Araclari-Portable-1.3.1.zip` | If you want to run it without installing or carry it on a USB drive |
+| Setup | `Pars-Ofis-Araclari-Setup-1.5.0.exe` | If you want a Start menu shortcut and an uninstall entry |
+| Portable | `Pars-Ofis-Araclari-Portable-1.5.0.zip` | If you want to run it without installing or carry it on a USB drive |
 
 ## Installing with Setup
 
@@ -40,3 +40,24 @@ Change the interface language in **Settings > Language**. The window is rebuilt 
 ## Download folder
 
 The default download folder is Windows' `Downloads` folder. Change it in **Settings > Download folder**.
+
+## Updating
+
+The app checks for new versions by itself: on launch and at the interval chosen under **Settings > Updates** (every 6, 12 or 24 hours; can be turned off). Use **Check for updates** in the same section to check right away.
+
+- **Copy installed with Setup:** after you confirm, the new Setup package is downloaded and its SHA-256 digest verified; the app closes, the installer runs silently and the app is started again.
+- **Portable copy:** the portable package is downloaded from inside the app (progress, pause/resume). Extract the zip over the current folder when it finishes.
+
+## Download settings
+
+Under **Settings > Download settings**:
+
+- **Concurrent downloads:** how many downloads run at once (1-6). The rest are queued.
+- **Speed limit:** a shared cap for all downloads (unlimited or 512 KB/s - 10 MB/s).
+- **Proxy:** `http://host:port`, `socks5://host:port` or `user:password@host:port`. Leave it empty to follow the system proxy.
+
+The list of downloaded files lives on the **Downloads > Download history** page: redownload an entry or open its folder from there.
+
+## Appearance
+
+**Settings > Appearance** chooses the light/dark theme and a colour palette (Warm paper, Midnight blue, Sage).

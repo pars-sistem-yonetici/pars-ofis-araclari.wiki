@@ -32,6 +32,17 @@ ISO creation needs `oscdimg` from the Windows ADK. Install the ADK; `oscdimg` mu
 
 The address on the Settings page must point to a JSON file. Check in a browser that it is reachable.
 
+## Update check fails
+
+- Check the internet connection and access to GitHub.
+- If you use a proxy, enter it under **Settings > Download settings > Proxy**; an empty field follows the system proxy.
+- To check by hand, use **Settings > Updates > Check for updates**.
+
+## Downloads are slow
+
+- Check the **Speed limit** under **Settings > Download settings**; set it to Unlimited if needed.
+- When downloading several files, try raising **Concurrent downloads**.
+
 ## Reporting a problem
 
 If the problem persists, open an issue on the [GitHub issue page](https://github.com/pars-sistem-yonetici/pars-ofis-araclari/issues). Mention the page, the step that failed and the version number (bottom of the sidebar).
