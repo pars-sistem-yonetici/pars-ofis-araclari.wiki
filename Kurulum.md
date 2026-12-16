@@ -4,8 +4,8 @@ Pars Ofis Araçları iki biçimde dağıtılır. Her ikisi de [son sürüm](http
 
 | Paket | Dosya | Ne zaman |
 |---|---|---|
-| Setup | `Pars-Ofis-Araclari-Setup-1.5.0.exe` | Başlat menüsü kısayolu ve kaldırma kaydı istiyorsanız |
-| Portable | `Pars-Ofis-Araclari-Portable-1.5.0.zip` | Kurulum yapmadan çalıştırmak veya bir bellekte taşımak istiyorsanız |
+| Setup | `Pars-Ofis-Araclari-Setup-1.5.1.exe` | Başlat menüsü kısayolu ve kaldırma kaydı istiyorsanız |
+| Portable | `Pars-Ofis-Araclari-Portable-1.5.1.zip` | Kurulum yapmadan çalıştırmak veya bir bellekte taşımak istiyorsanız |
 
 ## Setup ile kurulum
 
